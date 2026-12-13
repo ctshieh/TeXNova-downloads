@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    { "id": "desktop", "label": "桌面程式" },
+    { "id": "tex-engine", "label": "TeX 編譯引擎" },
+    { "id": "math", "label": "數學與定理" },
+    { "id": "stem", "label": "科學與工程" },
+    { "id": "graphics", "label": "繪圖與圖表" },
+    { "id": "bibliography", "label": "書目與交叉引用" },
+    { "id": "cjk", "label": "繁中與 CJK" },
+    { "id": "fonts", "label": "字型" },
+    { "id": "templates", "label": "範本" }
+  ],
+  "entries": []
+}
