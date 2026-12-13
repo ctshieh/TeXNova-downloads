@@ -8,7 +8,8 @@
     { "id": "graphics", "label": "繪圖與圖表" },
     { "id": "bibliography", "label": "書目與交叉引用" },
     { "id": "cjk", "label": "繁中與 CJK" },
-    { "id": "fonts", "label": "字型" },
+    { "id": "fonts-b", "label": "B 路徑轉換字型" },
+    { "id": "fonts-c", "label": "C 路徑原始字型" },
     { "id": "templates", "label": "範本" }
   ],
   "entries": []
