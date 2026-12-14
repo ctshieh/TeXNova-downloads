@@ -18,6 +18,26 @@
 
 Memo、Exam、Quiz、Book 是使用者可選的文件範本分類。每份範本另列需要的引擎和 Bundle。已由基礎環境提供的依賴只記錄一次。原生 B／C 與相容引擎各自通過驗收才標為支援。
 
+## 首批日常使用清單
+
+以下 11 項來自使用者後補的兩張畫面所涵蓋的使用需求。「常用文件工具」在兩張都有出現，只計一次。採用 TeXNova 自己的名稱。僅排版環境是隨程式的基本依賴，其餘項目可按需下載，裝好後可離線使用。
+
+| TeXNova 名稱 | 首批驗收重點 |
+| --- | --- |
+| 排版環境與格式 | 無系統 TeX 時離線編譯標準 article／book，核對格式與基礎依賴。 |
+| 繁中與漢字排版 | 繁中數學稿、CJK 標準宣告與字型載入。另有五款 cwTeX，B 的 NPF 與 C 的原始 TTF 分包，保留 TTF 原檔名。 |
+| 常用字族 | 驗收常用文字與數學字族、字形及授權。 |
+| 擴充字族 | 依字族拆分下載，逐包驗收，列出配套資源及容量。 |
+| 阿拉伯文與波斯文排版 | 驗收連寫字形、由右至左，以及夾有數字或英文的混排。 |
+| Plain TeX 擴充 | 以代表性的 Plain TeX 文件驗收格式、宏包與引擎。 |
+| 學術寫作與出版 | 以數學書和論文驗收章節、摘要、目錄、出版社或學位論文樣式等各項宣告。 |
+| 常用文件工具 | 以列表、表格、腳註、跨參考等真實使用情境核對每個內含宏包。 |
+| 圖表與插圖 | 驗收插圖、繪圖套件、資料曲線，記錄格式與引擎限制。 |
+| 公式與科學記法 | 驗收 AMS 公式、多行對齊、符號、科學單位與化學式。數學與科學可分成獨立的下載包。 |
+| 引文與書目樣式 | 分別驗收 BibTeX 樣式和 BibLaTeX／Biber，核對引用與書目輸出。 |
+
+先用「繁中數學書」及「STEM 研究論文」跑通排版環境、CJK、文件工具、AMS／STEM、圖表和書目，再沿用各類測稿完成其餘首批項目。每一包獨立完成驗收就可公開，列出內含套件、引擎、相依、授權與 SHA-256。首次排入本清單時，這 11 項是首批驗收範圍，並非已上架的 Bundle。
+
 ## 分類、相依與寫作配置
 
 Texifier 官方 iOS 畫面顯示了必備基礎包、推薦與額外字型、字型工具、Plain TeX、額外 LaTeX／圖形、語言，以及音樂、遊戲、人文、出版等用途。語言包可獨立安裝，包含 CJK、日文、韓文及多種其他語言。套件清單也顯示相依包及含相依的安裝空間。官方畫面是部分清單，這裡以可確認的結構作為參考。[Bundle Manager 畫面](https://www.texifier.com/static/media/showcase/docs/apps/workspace/typesetting/bundle-manager/bundle-manager_ios_iphone.png) · [語言與用途畫面](https://www.texifier.com/static/media/showcase/docs/apps/workspace/typesetting/bundle-manager/bundle-languages_ios_iphone.png) · [相依明細](https://www.texifier.com/static/media/showcase/docs/apps/workspace/typesetting/bundle-manager/bundle-music-uninstalled_ios_iphone.png)
