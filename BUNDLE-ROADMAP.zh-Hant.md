@@ -18,6 +18,19 @@
 
 Memo、Exam、Quiz、Book 是使用者可選的文件範本分類。每份範本另列需要的引擎和 Bundle。已由基礎環境提供的依賴只記錄一次。原生 B／C 與相容引擎各自通過驗收才標為支援。
 
+## 分類、相依與寫作配置
+
+Texifier 官方 iOS 畫面顯示了必備基礎包、推薦與額外字型、字型工具、Plain TeX、額外 LaTeX／圖形、語言，以及音樂、遊戲、人文、出版等用途。語言包可獨立安裝，包含 CJK、日文、韓文及多種其他語言。套件清單也顯示相依包及含相依的安裝空間。官方畫面是部分清單，這裡以可確認的結構作為參考。[Bundle Manager 畫面](https://www.texifier.com/static/media/showcase/docs/apps/workspace/typesetting/bundle-manager/bundle-manager_ios_iphone.png) · [語言與用途畫面](https://www.texifier.com/static/media/showcase/docs/apps/workspace/typesetting/bundle-manager/bundle-languages_ios_iphone.png) · [相依明細](https://www.texifier.com/static/media/showcase/docs/apps/workspace/typesetting/bundle-manager/bundle-music-uninstalled_ios_iphone.png)
+
+| 層級 | TeXNova 的規劃 |
+| --- | --- |
+| 安裝層 | 必備基礎、首批推薦、專用擴充。另記內建、可下載、已下載、已安裝與有更新等狀態。 |
+| 資源類型 | 引擎與格式、LaTeX／Plain TeX 宏包、文件類別、字型與字型工具、書目／索引工具、範本與測件。 |
+| 用途與語言 | 以數學、學術出版、STEM、圖表、教學等用途與繁中等語言作為標籤。同一包只需要維護一份檔案和版本，可出現在多個入口。 |
+| 寫作配置 | 數學書、研究論文、繁中 STEM 稿是首批配置。每種配置由已盤點的 Bundle 組成，範本負責提供初稿。 |
+
+正式 Bundle 索引後續須讓每個 Bundle 指定相依 Bundle 與相容版本，並可由缺少的檔名（例如 amsmath.sty）反查提供它、且適用於目前引擎的平台包。只有當相依和目標引擎的代表稿均通過，才算該寫作配置可用。目前公布的是分類架構和驗收順序，尚無合格資產變更。
+
 ## 每一類怎麼完成並公開
 
 1. 為每類維護同一筆追蹤紀錄，從「規劃」更新到「資源盤點」「已建置」「已驗收」「已公開」。紀錄包含主責、卡點、對應測稿、依賴和下一步，同一版本沿用一筆紀錄。
