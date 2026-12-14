@@ -1,19 +1,20 @@
 {
   "schemaVersion": 1,
   "categories": [
-    {"id": "desktop", "label":"TeXNova 桌面程式"},
-    {"id": "tex-engine", "label":"排版環境與格式"},
-    {"id": "math", "label":"公式與定理"},
-    {"id": "stem", "label":"科學記法"},
-    {"id": "graphics", "label":"圖表與插圖"},
-    {"id": "bibliography", "label":"引文、書目與索引"},
-    {"id": "cjk", "label":"文字與語言"},
-    {"id": "fonts-b", "label":"B 路徑預轉字型"},
-    {"id": "fonts-c", "label":"C 路徑原始字型"},
-    {"id": "templates", "label":"寫作範本"},
-    {"id": "publishing", "label":"學術寫作與出版"},
-    {"id": "font-tools", "label":"字型工具與配套資源"},
-    {"id": "specialist", "label":"專業排版"}
+    {"id": "desktop", "label": "TeXNova 桌面程式"},
+    {"id": "tex-engine", "label": "排版環境與格式"},
+    {"id": "math", "label": "公式與定理"},
+    {"id": "stem", "label": "科學記法"},
+    {"id": "graphics", "label": "圖表與插圖"},
+    {"id": "bibliography", "label": "引文、書目與索引"},
+    {"id": "cjk", "label": "文字與語言"},
+    {"id": "cwtex", "label": "CJK／cwTeX 字型支援", "parentId": "cjk"},
+    {"id": "fonts-b", "label": "B 路徑預轉字型"},
+    {"id": "fonts-c", "label": "C 路徑原始字型"},
+    {"id": "templates", "label": "寫作範本"},
+    {"id": "publishing", "label": "學術寫作與出版"},
+    {"id": "font-tools", "label": "字型工具與配套資源"},
+    {"id": "specialist", "label": "專業排版"}
   ],
   "entries": []
 }
