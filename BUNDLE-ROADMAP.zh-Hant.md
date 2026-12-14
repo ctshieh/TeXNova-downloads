@@ -31,6 +31,25 @@ Texifier 官方 iOS 畫面顯示了必備基礎包、推薦與額外字型、字
 
 正式 Bundle 索引後續須讓每個 Bundle 指定相依 Bundle 與相容版本，並可由缺少的檔名（例如 amsmath.sty）反查提供它、且適用於目前引擎的平台包。只有當相依和目標引擎的代表稿均通過，才算該寫作配置可用。目前公布的是分類架構和驗收順序，尚無合格資產變更。
 
+## TeXNova 的資源名稱
+
+以下名稱用於 TeXNova 下載目錄和套件管理。每個項目可依語言、引擎及用途篩選。資源可由不同寫作配置共用，不需要為每種文件複製一份套件。
+
+| 中文 | English | 範圍與優先次序 |
+| --- | --- | --- |
+| 排版環境與格式 | Typesetting Runtimes and Formats | 首批。引擎、LaTeX 格式、基礎文件類別與基礎依賴。Plain TeX 可另列一包。 |
+| 公式與定理 | Equations and Theorems | 首批。AMS 公式、矩陣、定理與數學符號。 |
+| 學術寫作與出版 | Academic Writing and Typesetting | 首批做數學書與論文常用的章節、列表、表格和標題。出版社類別與學位論文樣式後續擴充。 |
+| 引文、書目與索引 | Citations, References and Indexing | 首批做基本引用與書目。進階樣式與索引可各自下載。 |
+| 科學記法 | Scientific Notation | 首批。單位、量綱與化學反應式。 |
+| 圖表與插圖 | Figures and Data Plots | 首批做插圖和資料曲線。電路圖等進階圖形另包。 |
+| 文字與語言 | Scripts and Language Settings | 首批繁中與 CJK。日文、韓文、阿拉伯文及其他語言依實際語言與引擎拆包。 |
+| 字型資源 | Typeface Resources | B 路徑預轉字型、C 路徑原始字型、字型工具與配套資源各自列項。來源 TTF 保留原檔名與內容。 |
+| 專業排版 | Specialist Typesetting | 人文、樂譜與棋譜等按用途擴充。 |
+| 寫作範本 | Document Starters | 數學書、研究論文和繁中 STEM 優先；其他範本隨相依資源完成後加入。 |
+
+介面上的分類名稱和 Bundle 名稱由 TeXNova 自行定義。LaTeX 套件的上游名稱、授權名稱、字型原檔名及檔案內部家族名稱按實際資料列出。
+
 ## 每一類怎麼完成並公開
 
 1. 為每類維護同一筆追蹤紀錄，從「規劃」更新到「資源盤點」「已建置」「已驗收」「已公開」。紀錄包含主責、卡點、對應測稿、依賴和下一步，同一版本沿用一筆紀錄。
